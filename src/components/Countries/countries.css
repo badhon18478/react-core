@@ -1,0 +1,9 @@
+.countries {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  border: 2px solid blue;
+  border-radius: 30px;
+  background-color: #f0f8ff;
+}

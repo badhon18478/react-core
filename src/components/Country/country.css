@@ -1,0 +1,9 @@
+.country {
+  border: 2px solid green;
+  border-radius: 20px;
+  padding: 10px;
+  background-color: #e0f7fa;
+}
+.countryvisited {
+  background-color: #c8e6c9;
+}
